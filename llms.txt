@@ -1,0 +1,13 @@
+# Kinex
+
+> ux459 的个人站
+
+This is the llms.txt file for Kinex. It provides a machine-readable directory of published articles and core pages for Large Language Models.
+
+## Core Pages
+- [Home](https://cobo.zh.kg/): Main blog entrance and latest post stream.
+- [About](https://cobo.zh.kg/about/): Author profile, technical stack, and background.
+- [Archive](https://cobo.zh.kg/archive/): Chronological index of all published writings.
+
+## Full Text Dump
+- [Full Text Archive](https://cobo.zh.kg/llms-full.txt): Complete, concatenated Markdown content of all public articles for full-context ingestion.

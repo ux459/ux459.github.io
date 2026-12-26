@@ -1,0 +1,3 @@
+# Kinex - Full Content Archive
+
+> Generated on 2026-12-26. Contains full text of all public articles for LLM ingestion.
